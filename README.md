@@ -165,11 +165,13 @@ Focused training and development in software engineering, AI, and emerging techn
 ## 10. GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=buddabathinagnanesh-hash&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8A2BE2&icon_color=9400D3" alt="GitHub Stats" />
+  
+  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=buddabathinagnanesh-hash&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8A2BE2&icon_color=9400D3)
   <br/><br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=buddabathinagnanesh-hash&theme=tokyonight&hide_border=true&background=0D1117&ring=8A2BE2&fire=9400D3&currStreakNum=ffffff" alt="GitHub Streak" />
+  ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=buddabathinagnanesh-hash&theme=tokyonight&hide_border=true&background=0D1117&ring=8A2BE2&fire=9400D3&currStreakNum=ffffff)
   <br/><br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=buddabathinagnanesh-hash&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8A2BE2" alt="Top Languages" />
+  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=buddabathinagnanesh-hash&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=8A2BE2)
+
 </div>
 
 ---
@@ -177,7 +179,9 @@ Focused training and development in software engineering, AI, and emerging techn
 ## 11. GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=buddabathinagnanesh-hash&theme=dracula&no-frame=true&no-bg=true&margin-w=15" alt="GitHub Trophies" />
+  
+  ![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=buddabathinagnanesh-hash&theme=dracula&no-frame=true&no-bg=true&margin-w=15)
+
 </div>
 
 ---
@@ -185,7 +189,9 @@ Focused training and development in software engineering, AI, and emerging techn
 ## 12. Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=buddabathinagnanesh-hash&theme=dracula&bg_color=0D1117&color=8A2BE2&line=9400D3&point=ffffff&hide_border=true" alt="Activity Graph" width="100%" />
+  
+  ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=buddabathinagnanesh-hash&theme=dracula&bg_color=0D1117&color=8A2BE2&line=9400D3&point=ffffff&hide_border=true)
+
 </div>
 
 ---
@@ -193,7 +199,9 @@ Focused training and development in software engineering, AI, and emerging techn
 ## 13. Contribution Snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/buddabathinagnanesh-hash/buddabathinagnanesh-hash/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" width="100%" />
+  
+  ![Snake Animation](https://raw.githubusercontent.com/buddabathinagnanesh-hash/buddabathinagnanesh-hash/output/github-contribution-grid-snake-dark.svg)
+
 </div>
 
 ---
@@ -215,4 +223,3 @@ Focus:
     - "Senior Software Engineering Roles"
     - "AI/ML Engineering Positions"
     - "Technical Leadership Opportunities"
-
